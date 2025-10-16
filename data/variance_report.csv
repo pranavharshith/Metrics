@@ -1,0 +1,7 @@
+boundary_type,test_type,mean_us,median_us,std_dev_us,variance_us2,min_us,max_us,sample_size,coefficient_of_variation
+monolith,detailed,0.439491,0.451651,0.069070,0.004771,0.374199,0.540228,5,15.72
+monolith,concurrency,0.119867,0.112000,0.026538,0.000704,0.108000,0.214000,15,22.14
+import_call,detailed,0.280365,0.278963,0.056708,0.003216,0.219222,0.357755,5,20.23
+import_call,concurrency,0.136600,0.112000,0.042117,0.001774,0.105000,0.227000,15,30.83
+dynamic_import,detailed,0.218806,0.215836,0.008242,0.000068,0.212891,0.232780,5,3.77
+dynamic_import,concurrency,0.120267,0.111000,0.023135,0.000535,0.107000,0.192000,15,19.24

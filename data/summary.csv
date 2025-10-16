@@ -1,0 +1,5 @@
+name,median_avg_us,mean_avg_us,runs
+dynamic_import,0.30167,0.3366426,5
+import_call,0.048118,0.0491428,5
+ipc_process,70.849656,74.9521218,5
+monolith,0.030335,0.0309226,5

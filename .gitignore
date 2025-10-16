@@ -1,0 +1,53 @@
+# WINDsurf Generated .gitignore
+# Purpose: Exclude machine-local and temporary files from version control
+# Generated: October 15, 2025 - Research restructuring
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache/
+.pytest_cache/
+.hypothesis
+
+# Virtual environments
+venv/
+env/
+ENV/
+env/bld/
+env/Scripts/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+test.txt

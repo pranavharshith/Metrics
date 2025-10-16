@@ -1,0 +1,275 @@
+{
+  "timestamp": "2025-10-15T05:55:33",
+  "boundary_tests": {
+    "monolith": {
+      "boundary_type": "monolith",
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "test_details": [
+        {
+          "test_id": "monolith_test_0",
+          "input": [
+            1,
+            2
+          ],
+          "expected": 4,
+          "actual": 4,
+          "status": "PASS"
+        },
+        {
+          "test_id": "monolith_test_1",
+          "input": [
+            10,
+            20
+          ],
+          "expected": 31,
+          "actual": 31,
+          "status": "PASS"
+        },
+        {
+          "test_id": "monolith_test_2",
+          "input": [
+            0,
+            0
+          ],
+          "expected": 1,
+          "actual": 1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "monolith_test_3",
+          "input": [
+            -5,
+            3
+          ],
+          "expected": -1,
+          "actual": -1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "monolith_test_4",
+          "input": [
+            100,
+            -50
+          ],
+          "expected": 51,
+          "actual": 51,
+          "status": "PASS"
+        }
+      ],
+      "success_rate": 1.0
+    },
+    "import_call": {
+      "boundary_type": "import_call",
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "test_details": [
+        {
+          "test_id": "import_call_test_0",
+          "input": [
+            1,
+            2
+          ],
+          "expected": 4,
+          "actual": 4,
+          "status": "PASS"
+        },
+        {
+          "test_id": "import_call_test_1",
+          "input": [
+            10,
+            20
+          ],
+          "expected": 31,
+          "actual": 31,
+          "status": "PASS"
+        },
+        {
+          "test_id": "import_call_test_2",
+          "input": [
+            0,
+            0
+          ],
+          "expected": 1,
+          "actual": 1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "import_call_test_3",
+          "input": [
+            -5,
+            3
+          ],
+          "expected": -1,
+          "actual": -1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "import_call_test_4",
+          "input": [
+            100,
+            -50
+          ],
+          "expected": 51,
+          "actual": 51,
+          "status": "PASS"
+        }
+      ],
+      "success_rate": 1.0
+    },
+    "dynamic_import": {
+      "boundary_type": "dynamic_import",
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "test_details": [
+        {
+          "test_id": "dynamic_import_test_0",
+          "input": [
+            1,
+            2
+          ],
+          "expected": 4,
+          "actual": 4,
+          "status": "PASS"
+        },
+        {
+          "test_id": "dynamic_import_test_1",
+          "input": [
+            10,
+            20
+          ],
+          "expected": 31,
+          "actual": 31,
+          "status": "PASS"
+        },
+        {
+          "test_id": "dynamic_import_test_2",
+          "input": [
+            0,
+            0
+          ],
+          "expected": 1,
+          "actual": 1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "dynamic_import_test_3",
+          "input": [
+            -5,
+            3
+          ],
+          "expected": -1,
+          "actual": -1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "dynamic_import_test_4",
+          "input": [
+            100,
+            -50
+          ],
+          "expected": 51,
+          "actual": 51,
+          "status": "PASS"
+        }
+      ],
+      "success_rate": 1.0
+    },
+    "ipc_process": {
+      "boundary_type": "ipc_process",
+      "tests_passed": 5,
+      "tests_failed": 0,
+      "test_details": [
+        {
+          "test_id": "ipc_process_test_0",
+          "input": [
+            1,
+            2
+          ],
+          "expected": 4,
+          "actual": 4,
+          "status": "PASS"
+        },
+        {
+          "test_id": "ipc_process_test_1",
+          "input": [
+            10,
+            20
+          ],
+          "expected": 31,
+          "actual": 31,
+          "status": "PASS"
+        },
+        {
+          "test_id": "ipc_process_test_2",
+          "input": [
+            0,
+            0
+          ],
+          "expected": 1,
+          "actual": 1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "ipc_process_test_3",
+          "input": [
+            -5,
+            3
+          ],
+          "expected": -1,
+          "actual": -1,
+          "status": "PASS"
+        },
+        {
+          "test_id": "ipc_process_test_4",
+          "input": [
+            100,
+            -50
+          ],
+          "expected": 51,
+          "actual": 51,
+          "status": "PASS"
+        }
+      ],
+      "success_rate": 1.0
+    }
+  },
+  "cross_boundary_tests": {
+    "tests_passed": 2,
+    "tests_failed": 0,
+    "test_details": [
+      {
+        "test_id": "consistency_import_call",
+        "status": "PASS",
+        "message": "import_call results match monolith reference"
+      },
+      {
+        "test_id": "consistency_dynamic_import",
+        "status": "PASS",
+        "message": "dynamic_import results match monolith reference"
+      }
+    ]
+  },
+  "integration_tests": {
+    "tests_passed": 1,
+    "tests_failed": 0,
+    "test_details": [
+      {
+        "test_id": "module_import_test",
+        "status": "PASS",
+        "message": "Module import and usage working correctly"
+      }
+    ]
+  },
+  "performance_regression_tests": {
+    "tests_passed": 1,
+    "tests_failed": 0,
+    "test_details": [
+      {
+        "test_id": "baseline_comparison",
+        "status": "PASS",
+        "message": "Performance within acceptable bounds of baseline"
+      }
+    ]
+  }
+}

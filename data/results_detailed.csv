@@ -1,0 +1,2 @@
+timestamp,run_id,name,iterations,total_s,avg_us,rss_mb_before,rss_mb_after,rss_delta_mb
+2025-10-15T13:33:49,1,monolith,20000,0.836664,41.833195,20.578,28.672,8.094
